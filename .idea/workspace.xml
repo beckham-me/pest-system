@@ -1,0 +1,611 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9ff7d567-7878-4cd5-b97f-4ddc9119a91a" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/common-utils/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/common-utils/src/main/java/com/xs/nzwbh/common/result/PageResult.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/common-utils/src/main/java/com/xs/nzwbh/common/result/Result.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/common-utils/src/main/java/com/xs/nzwbh/common/result/ResultCodeEnum.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/common-utils/src/main/java/com/xs/nzwbh/common/util/AuthContextHolder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/common-utils/src/main/java/com/xs/nzwbh/common/util/FileHashUtil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/common-utils/src/main/java/com/xs/nzwbh/common/util/MinioUtil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/common-utils/src/main/java/com/xs/nzwbh/common/util/RestTemplateUtil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/common-utils/target/classes/com/xs/nzwbh/common/result/PageResult.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/common-utils/target/classes/com/xs/nzwbh/common/result/Result.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/common-utils/target/classes/com/xs/nzwbh/common/result/ResultCodeEnum.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/common-utils/target/classes/com/xs/nzwbh/common/util/AuthContextHolder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/common-utils/target/classes/com/xs/nzwbh/common/util/FileHashUtil.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/common-utils/target/classes/com/xs/nzwbh/common/util/MinioUtil.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/common-utils/target/classes/com/xs/nzwbh/common/util/RestTemplateUtil.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/service-utils/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/service-utils/src/main/java/com/xs/nzwbh/common/config/BloomFilterConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/service-utils/src/main/java/com/xs/nzwbh/common/config/CorsConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/service-utils/src/main/java/com/xs/nzwbh/common/config/ElasticsearchConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/service-utils/src/main/java/com/xs/nzwbh/common/config/MybatisPlusConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/service-utils/src/main/java/com/xs/nzwbh/common/config/RabbitMQConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/service-utils/src/main/java/com/xs/nzwbh/common/config/RedisConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/service-utils/src/main/java/com/xs/nzwbh/common/config/RestTemplateConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/service-utils/src/main/java/com/xs/nzwbh/common/config/XxlJobConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/service-utils/src/main/java/com/xs/nzwbh/common/login/Login.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/service-utils/src/main/java/com/xs/nzwbh/common/login/LoginAspecy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/service-utils/target/classes/com/xs/nzwbh/common/config/BloomFilterConfig.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/service-utils/target/classes/com/xs/nzwbh/common/config/CorsConfig$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/service-utils/target/classes/com/xs/nzwbh/common/config/CorsConfig.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/service-utils/target/classes/com/xs/nzwbh/common/config/ElasticsearchConfig.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/service-utils/target/classes/com/xs/nzwbh/common/config/MybatisPlusConfig.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/service-utils/target/classes/com/xs/nzwbh/common/config/RabbitMQConfig.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/service-utils/target/classes/com/xs/nzwbh/common/config/RedisConfig$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/service-utils/target/classes/com/xs/nzwbh/common/config/RedisConfig.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/service-utils/target/classes/com/xs/nzwbh/common/config/RestTemplateConfig.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/service-utils/target/classes/com/xs/nzwbh/common/config/XxlJobConfig.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/service-utils/target/classes/com/xs/nzwbh/common/login/Login.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/service-utils/target/classes/com/xs/nzwbh/common/login/LoginAspecy.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/base/BaseEntity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/dto/AnnouncementDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/dto/ChatRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/dto/ChatResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/dto/CropDiseasesAndPestsDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/dto/CropDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/dto/FeedbackDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/dto/LoginRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/dto/RecognizeImageDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/dto/RecognizeMessage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/dto/RecognizeVideoDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/dto/TextChunk.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/dto/ToolDecision.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/dto/ToolResult.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/entity/Admin.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/entity/Announcement.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/entity/Crop.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/entity/CropDiseasesAndPests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/entity/Feedback.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/entity/PestDetection.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/entity/RecognizeRecord.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/entity/SearchHistory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/entity/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/esentity/CropDiseasesAndPestsDocument.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/esentity/CropDocument.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/mgrvo/Crop1Vo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/mgrvo/DiseasesAndPestsVo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/mgrvo/SearchHistory1Vo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/mgrvo/UserVo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/vo/AnnouncementVo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/vo/CropDiseasesAndPestsVo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/vo/CropVo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/vo/FeedbackVO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/vo/RecognizeResultVO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/vo/RecognizeVO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/vo/SearchHistoryVo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/vo/SearchVo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/vo/UserLoginVo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/src/main/java/com/xs/nzwbh/model/vo/UserVo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/base/BaseEntity.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/dto/AnnouncementDto.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/dto/ChatRequest.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/dto/ChatResponse.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/dto/CropDiseasesAndPestsDto.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/dto/CropDto.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/dto/FeedbackDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/dto/LoginRequest.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/dto/RecognizeImageDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/dto/RecognizeMessage.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/dto/RecognizeVideoDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/dto/ToolDecision.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/dto/ToolResult.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/entity/Admin.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/entity/Announcement.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/entity/Crop.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/entity/CropDiseasesAndPests.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/entity/Feedback.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/entity/PestDetection.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/entity/RecognizeRecord.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/entity/SearchHistory.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/entity/User.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/esentity/CropDiseasesAndPestsDocument.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/esentity/CropDocument.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/mgrvo/Crop1Vo.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/mgrvo/DiseasesAndPestsVo.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/mgrvo/SearchHistory1Vo.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/mgrvo/UserVo.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/vo/AnnouncementVo.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/vo/CropDiseasesAndPestsVo.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/vo/CropVo.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/vo/FeedbackVO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/vo/RecognizeResultVO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/vo/RecognizeVO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/vo/SearchHistoryVo.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/vo/SearchVo.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/vo/UserLoginVo.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/target/classes/com/xs/nzwbh/model/vo/UserVo.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server-gateway/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server-gateway/src/main/java/com/xs/nzwbh/ServerGatewayApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server-gateway/src/main/java/com/xs/nzwbh/gateway/config/CircuitBreakerConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server-gateway/src/main/java/com/xs/nzwbh/gateway/config/GatewayFlowConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server-gateway/src/main/java/com/xs/nzwbh/gateway/config/GatewaySentinelConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server-gateway/src/main/java/com/xs/nzwbh/gateway/filter/AuthGlobalFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server-gateway/src/main/java/com/xs/nzwbh/gateway/handler/SentinelBlockHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server-gateway/src/main/resources/bootstrap.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server-gateway/target/classes/bootstrap.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server-gateway/target/classes/com/xs/nzwbh/ServerGatewayApplication.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server-gateway/target/classes/com/xs/nzwbh/gateway/filter/AuthGlobalFilter.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-admin-client/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-admin-client/src/main/java/com/xs/nzwbh/admin/client/AdminFeignClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-admin-client/target/classes/com/xs/nzwbh/admin/client/AdminFeignClient.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-ai-client/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-ai-client/src/main/java/com/xs/nzwbh/ai/client/AiFeignClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-ai-client/src/main/java/com/xs/nzwbh/ai/config/FeignConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-ai-client/target/classes/com/xs/nzwbh/ai/client/AiFeignClient.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-ai-client/target/classes/com/xs/nzwbh/ai/config/FeignConfig.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-aillm-client/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-aillm-client/src/main/java/com/xs/nzwbh/aillm/client/AillmFeignClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-aillm-client/target/classes/com/xs/nzwbh/aillm/client/AillmFeignClient.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-announcement-client/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-announcement-client/src/main/java/com/xs/nzwbh/announcement/client/AnnouncementFeignClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-announcement-client/target/classes/com/xs/nzwbh/announcement/client/AnnouncementFeignClient.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-crop-client/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-crop-client/src/main/java/com/xs/nzwbh/crop/client/CropFeignClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-crop-client/target/classes/com/xs/nzwbh/crop/client/CropFeignClient.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-map-client/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-map-client/src/main/java/com/xs/nzwbh/map/client/MapFeignClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-map-client/target/classes/com/xs/nzwbh/map/client/MapFeignClient.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-pest-client/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-pest-client/src/main/java/com/xs/nzwbh/pest/client/CropPestFeignClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-pest-client/target/classes/com/xs/nzwbh/pest/client/CropPestFeignClient.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-search-client/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-search-client/src/main/java/com/xs/nzwbh/search/client/SearchFeignClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-search-client/target/classes/com/xs/nzwbh/search/client/SearchFeignClient.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-user-client/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-user-client/src/main/java/com/xs/nzwbh/user/client/UserFeignClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-client/service-user-client/target/classes/com/xs/nzwbh/user/client/UserFeignClient.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-admin/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-admin/src/main/java/com/xs/nzwbh/ServiceAdminApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-admin/src/main/java/com/xs/nzwbh/admin/controller/AdminController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-admin/src/main/java/com/xs/nzwbh/admin/mapper/AdminMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-admin/src/main/java/com/xs/nzwbh/admin/service/AdminService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-admin/src/main/java/com/xs/nzwbh/admin/service/impl/AdminServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-admin/src/main/resources/bootstrap.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-admin/target/classes/bootstrap.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-admin/target/classes/com/xs/nzwbh/ServiceAdminApplication.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-admin/target/classes/com/xs/nzwbh/admin/controller/AdminController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-admin/target/classes/com/xs/nzwbh/admin/mapper/AdminMapper.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-admin/target/classes/com/xs/nzwbh/admin/service/AdminService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-admin/target/classes/com/xs/nzwbh/admin/service/impl/AdminServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-ai/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-ai/src/main/java/com/xs/nzwbh/ServiceAiApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-ai/src/main/java/com/xs/nzwbh/config/AsyncConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-ai/src/main/java/com/xs/nzwbh/config/MinioConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-ai/src/main/java/com/xs/nzwbh/config/RabbitMQConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-ai/src/main/java/com/xs/nzwbh/controller/RecognizeController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-ai/src/main/java/com/xs/nzwbh/mapper/RecognizeRecordMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-ai/src/main/java/com/xs/nzwbh/mq/RecognizeConsumer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-ai/src/main/java/com/xs/nzwbh/service/RecognizeService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-ai/src/main/java/com/xs/nzwbh/service/impl/RecognizeServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-ai/src/main/resources/bootstrap.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-ai/target/classes/bootstrap.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-ai/target/classes/com/xs/nzwbh/ServiceAiApplication.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-ai/target/classes/com/xs/nzwbh/controller/RecognizeController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-ai/target/classes/com/xs/nzwbh/mapper/RecognizeRecordMapper.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-ai/target/classes/com/xs/nzwbh/service/RecognizeService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-ai/target/classes/com/xs/nzwbh/service/impl/RecognizeServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/src/main/java/com/xs/nzwbh/ServiceAillmApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/src/main/java/com/xs/nzwbh/agent/PestAgent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/src/main/java/com/xs/nzwbh/config/AiConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/src/main/java/com/xs/nzwbh/config/MinioConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/src/main/java/com/xs/nzwbh/config/WebClientConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/src/main/java/com/xs/nzwbh/controller/PestAiController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/src/main/java/com/xs/nzwbh/init/RagDataInitializer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/src/main/java/com/xs/nzwbh/memory/entity/ChatMessage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/src/main/java/com/xs/nzwbh/memory/entity/MessageDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/src/main/java/com/xs/nzwbh/memory/repository/ChatMessageRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/src/main/java/com/xs/nzwbh/memory/service/ChatMemoryService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/src/main/java/com/xs/nzwbh/rag/PestEmbeddingService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/src/main/java/com/xs/nzwbh/rag/PestHybridSearchService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/src/main/java/com/xs/nzwbh/rag/PestIndexService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/src/main/java/com/xs/nzwbh/rag/PestVectorDocument.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/src/main/java/com/xs/nzwbh/service/PestAiService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/src/main/java/com/xs/nzwbh/service/impl/PestAiServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/src/main/java/com/xs/nzwbh/tools/PestDetectTool.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/src/main/java/com/xs/nzwbh/tools/PesticideTool.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/src/main/java/com/xs/nzwbh/tools/ToolDispatcher.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/src/main/java/com/xs/nzwbh/util/MinioUtil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/src/main/java/com/xs/nzwbh/util/TextChunkUtil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/src/main/resources/bootstrap.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/target/classes/com/xs/nzwbh/ServiceAillmApplication.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/target/classes/com/xs/nzwbh/agent/PestAgent.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/target/classes/com/xs/nzwbh/config/AiConfig.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/target/classes/com/xs/nzwbh/config/WebClientConfig.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/target/classes/com/xs/nzwbh/controller/PestAiController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/target/classes/com/xs/nzwbh/memory/entity/ChatMessage.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/target/classes/com/xs/nzwbh/memory/repository/ChatMessageRepository.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/target/classes/com/xs/nzwbh/memory/service/ChatMemoryService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/target/classes/com/xs/nzwbh/rag/PestEmbeddingService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/target/classes/com/xs/nzwbh/rag/PestHybridSearchService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/target/classes/com/xs/nzwbh/rag/PestIndexService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/target/classes/com/xs/nzwbh/rag/PestVectorDocument.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/target/classes/com/xs/nzwbh/service/PestAiService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/target/classes/com/xs/nzwbh/service/impl/PestAiServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/target/classes/com/xs/nzwbh/tools/PestDetectTool.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/target/classes/com/xs/nzwbh/tools/PesticideTool.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/target/classes/com/xs/nzwbh/tools/ToolDispatcher.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-aillm/target/classes/com/xs/nzwbh/util/TokenUtil.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-announcement/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-announcement/src/main/java/com/xs/nzwbh/ServiceAnnouncementApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-announcement/src/main/java/com/xs/nzwbh/announcement/controller/AnnouncementController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-announcement/src/main/java/com/xs/nzwbh/announcement/mapper/AnnouncementMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-announcement/src/main/java/com/xs/nzwbh/announcement/service/AnnouncementService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-announcement/src/main/java/com/xs/nzwbh/announcement/service/impl/AnnouncementServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-announcement/src/main/resources/bootstrap.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-announcement/target/classes/bootstrap.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-announcement/target/classes/com/xs/nzwbh/ServiceAnnouncementApplication.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-announcement/target/classes/com/xs/nzwbh/announcement/controller/AnnouncementController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-announcement/target/classes/com/xs/nzwbh/announcement/mapper/AnnouncementMapper.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-announcement/target/classes/com/xs/nzwbh/announcement/service/AnnouncementService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-announcement/target/classes/com/xs/nzwbh/announcement/service/impl/AnnouncementServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-crop/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-crop/src/main/java/com/xs/nzwbh/ServiceCropApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-crop/src/main/java/com/xs/nzwbh/crop/config/BloomFilterConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-crop/src/main/java/com/xs/nzwbh/crop/config/BloomFilterInitializer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-crop/src/main/java/com/xs/nzwbh/crop/controller/CropController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-crop/src/main/java/com/xs/nzwbh/crop/es/CropRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-crop/src/main/java/com/xs/nzwbh/crop/job/DataSyncJob.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-crop/src/main/java/com/xs/nzwbh/crop/listener/CanalMessageListener.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-crop/src/main/java/com/xs/nzwbh/crop/mapper/CropMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-crop/src/main/java/com/xs/nzwbh/crop/service/CropService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-crop/src/main/java/com/xs/nzwbh/crop/service/impl/CropServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-crop/src/main/resources/bootstrap.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-crop/target/classes/bootstrap.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-crop/target/classes/com/xs/nzwbh/ServiceCropApplication.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-crop/target/classes/com/xs/nzwbh/crop/controller/CropController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-crop/target/classes/com/xs/nzwbh/crop/mapper/CropMapper.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-crop/target/classes/com/xs/nzwbh/crop/service/CropService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-crop/target/classes/com/xs/nzwbh/crop/service/impl/CropServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pest/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pest/src/main/java/com/xs/nzwbh/pest/ServiceCropPestApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pest/src/main/java/com/xs/nzwbh/pest/config/BloomFilterConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pest/src/main/java/com/xs/nzwbh/pest/config/BloomFilterInitializer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pest/src/main/java/com/xs/nzwbh/pest/controller/CropPestController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pest/src/main/java/com/xs/nzwbh/pest/es/repository/CropDiseasesAndPestsRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pest/src/main/java/com/xs/nzwbh/pest/job/DataSyncJob.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pest/src/main/java/com/xs/nzwbh/pest/listener/CanalMessageListener.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pest/src/main/java/com/xs/nzwbh/pest/mapper/CropPestMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pest/src/main/java/com/xs/nzwbh/pest/service/CropPestService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pest/src/main/java/com/xs/nzwbh/pest/service/impl/CropPestServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pest/src/main/resources/bootstrap.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pest/target/classes/bootstrap.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pest/target/classes/com/xs/nzwbh/pest/ServiceCropPestApplication.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pest/target/classes/com/xs/nzwbh/pest/controller/CropPestController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pest/target/classes/com/xs/nzwbh/pest/mapper/CropPestMapper.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pest/target/classes/com/xs/nzwbh/pest/service/CropPestService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pest/target/classes/com/xs/nzwbh/pest/service/impl/CropPestServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pestDetection/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pestDetection/src/main/java/com/xs/nzwbh/detect/ServiceDetectApplicaton.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pestDetection/src/main/java/com/xs/nzwbh/detect/controller/HeatmapController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pestDetection/src/main/java/com/xs/nzwbh/detect/mapper/PestDetectionMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pestDetection/src/main/java/com/xs/nzwbh/detect/service/PestDetectionService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pestDetection/src/main/java/com/xs/nzwbh/detect/service/impl/PestDetectionServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pestDetection/src/main/resources/bootstrap.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pestDetection/target/classes/bootstrap.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pestDetection/target/classes/com/xs/nzwbh/detect/ServiceDetectApplicaton.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pestDetection/target/classes/com/xs/nzwbh/detect/controller/HeatmapController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pestDetection/target/classes/com/xs/nzwbh/detect/mapper/PestDetectionMapper.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pestDetection/target/classes/com/xs/nzwbh/detect/service/PestDetectionService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-pestDetection/target/classes/com/xs/nzwbh/detect/service/impl/PestDetectionServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-search/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-search/src/main/java/com/xs/nzwbh/ServiceSearchApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-search/src/main/java/com/xs/nzwbh/search/config/SearchExecutorConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-search/src/main/java/com/xs/nzwbh/search/config/SearchProperties.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-search/src/main/java/com/xs/nzwbh/search/controller/SearchController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-search/src/main/java/com/xs/nzwbh/search/controller/SearchHistoryController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-search/src/main/java/com/xs/nzwbh/search/mapper/SearchHistoryMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-search/src/main/java/com/xs/nzwbh/search/service/SearchHistoryService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-search/src/main/java/com/xs/nzwbh/search/service/SearchService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-search/src/main/java/com/xs/nzwbh/search/service/impl/SearchHistoryServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-search/src/main/java/com/xs/nzwbh/search/service/impl/SearchServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-search/src/main/resources/bootstrap.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-search/target/classes/bootstrap.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-search/target/classes/com/xs/nzwbh/ServiceSearchApplication.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-search/target/classes/com/xs/nzwbh/search/controller/SearchController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-search/target/classes/com/xs/nzwbh/search/controller/SearchHistoryController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-search/target/classes/com/xs/nzwbh/search/mapper/SearchHistoryMapper.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-search/target/classes/com/xs/nzwbh/search/service/SearchHistoryService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-search/target/classes/com/xs/nzwbh/search/service/SearchService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-search/target/classes/com/xs/nzwbh/search/service/impl/SearchHistoryServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-search/target/classes/com/xs/nzwbh/search/service/impl/SearchServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-user/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-user/src/main/java/com/xs/nzwbh/ServiceUserApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-user/src/main/java/com/xs/nzwbh/user/config/WxConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-user/src/main/java/com/xs/nzwbh/user/config/WxConfigOperator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-user/src/main/java/com/xs/nzwbh/user/controller/FeedbackController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-user/src/main/java/com/xs/nzwbh/user/controller/UserController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-user/src/main/java/com/xs/nzwbh/user/mapper/FeedbackMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-user/src/main/java/com/xs/nzwbh/user/mapper/UserMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-user/src/main/java/com/xs/nzwbh/user/service/FeedbackService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-user/src/main/java/com/xs/nzwbh/user/service/UserService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-user/src/main/java/com/xs/nzwbh/user/service/impl/FeedbackServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-user/src/main/java/com/xs/nzwbh/user/service/impl/UserServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-user/src/main/resources/bootstrap.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-user/target/classes/bootstrap.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-user/target/classes/com/xs/nzwbh/ServiceUserApplication.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-user/target/classes/com/xs/nzwbh/user/config/WxConfig.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-user/target/classes/com/xs/nzwbh/user/config/WxConfigOperator.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-user/target/classes/com/xs/nzwbh/user/controller/FeedbackController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-user/target/classes/com/xs/nzwbh/user/controller/UserController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-user/target/classes/com/xs/nzwbh/user/mapper/FeedbackMapper.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-user/target/classes/com/xs/nzwbh/user/mapper/UserMapper.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-user/target/classes/com/xs/nzwbh/user/service/FeedbackService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-user/target/classes/com/xs/nzwbh/user/service/UserService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-user/target/classes/com/xs/nzwbh/user/service/impl/FeedbackServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service/service-user/target/classes/com/xs/nzwbh/user/service/impl/UserServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/src/main/java/com/xs/nzwbh/WebAdminApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/src/main/java/com/xs/nzwbh/admin/controller/AnnouncementController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/src/main/java/com/xs/nzwbh/admin/controller/CropManageController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/src/main/java/com/xs/nzwbh/admin/controller/FeedbackController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/src/main/java/com/xs/nzwbh/admin/controller/LoginController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/src/main/java/com/xs/nzwbh/admin/controller/PestManageController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/src/main/java/com/xs/nzwbh/admin/controller/SearchHistoryController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/src/main/java/com/xs/nzwbh/admin/controller/UserManagermentController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/src/main/resources/bootstrap.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/target/classes/bootstrap.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/target/classes/com/xs/nzwbh/WebAdminApplication.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/target/classes/com/xs/nzwbh/admin/controller/AnnouncementController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/target/classes/com/xs/nzwbh/admin/controller/CropManageController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/target/classes/com/xs/nzwbh/admin/controller/FeedbackController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/target/classes/com/xs/nzwbh/admin/controller/LoginController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/target/classes/com/xs/nzwbh/admin/controller/PestManageController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/target/classes/com/xs/nzwbh/admin/controller/SearchHistoryController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/target/classes/com/xs/nzwbh/admin/controller/UserManagermentController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/target/classes/com/xs/nzwbh/admin/service/AnnouncementService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/target/classes/com/xs/nzwbh/admin/service/CropService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/target/classes/com/xs/nzwbh/admin/service/FeedbackService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/target/classes/com/xs/nzwbh/admin/service/LoginService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/target/classes/com/xs/nzwbh/admin/service/PestService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/target/classes/com/xs/nzwbh/admin/service/SearchHistoryService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/target/classes/com/xs/nzwbh/admin/service/UserManagermentService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/target/classes/com/xs/nzwbh/admin/service/impl/AnnouncementServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/target/classes/com/xs/nzwbh/admin/service/impl/CropServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/target/classes/com/xs/nzwbh/admin/service/impl/FeedbackServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/target/classes/com/xs/nzwbh/admin/service/impl/LoginServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/target/classes/com/xs/nzwbh/admin/service/impl/PestServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/target/classes/com/xs/nzwbh/admin/service/impl/SearchHistoryServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-mgr/target/classes/com/xs/nzwbh/admin/service/impl/UserManagermentServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/src/main/java/com/xs/nzwbh/WebUserApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/src/main/java/com/xs/nzwbh/user/controller/AnnouncementController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/src/main/java/com/xs/nzwbh/user/controller/CropController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/src/main/java/com/xs/nzwbh/user/controller/CropPestController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/src/main/java/com/xs/nzwbh/user/controller/FeedbackController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/src/main/java/com/xs/nzwbh/user/controller/HeatmapController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/src/main/java/com/xs/nzwbh/user/controller/PestChatController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/src/main/java/com/xs/nzwbh/user/controller/RecognizeController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/src/main/java/com/xs/nzwbh/user/controller/SearchController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/src/main/java/com/xs/nzwbh/user/controller/UserController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/src/main/resources/bootstrap.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/target/classes/bootstrap.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/target/classes/com/xs/nzwbh/WebUserApplication.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/target/classes/com/xs/nzwbh/user/controller/AnnouncementController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/target/classes/com/xs/nzwbh/user/controller/CropController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/target/classes/com/xs/nzwbh/user/controller/CropPestController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/target/classes/com/xs/nzwbh/user/controller/FeedbackController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/target/classes/com/xs/nzwbh/user/controller/HeatmapController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/target/classes/com/xs/nzwbh/user/controller/PestChatController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/target/classes/com/xs/nzwbh/user/controller/RecognizeController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/target/classes/com/xs/nzwbh/user/controller/SearchController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/target/classes/com/xs/nzwbh/user/controller/UserController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/target/classes/com/xs/nzwbh/user/service/AnnouncementService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/target/classes/com/xs/nzwbh/user/service/CropPestService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/target/classes/com/xs/nzwbh/user/service/CropService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/target/classes/com/xs/nzwbh/user/service/FeedbackService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/target/classes/com/xs/nzwbh/user/service/HeatmapService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/target/classes/com/xs/nzwbh/user/service/RecognizeService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/target/classes/com/xs/nzwbh/user/service/SearchService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/target/classes/com/xs/nzwbh/user/service/UserService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/target/classes/com/xs/nzwbh/user/service/impl/AnnouncementServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/target/classes/com/xs/nzwbh/user/service/impl/CropPestServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/target/classes/com/xs/nzwbh/user/service/impl/CropServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/target/classes/com/xs/nzwbh/user/service/impl/FeedbackServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/target/classes/com/xs/nzwbh/user/service/impl/HeatmapServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/target/classes/com/xs/nzwbh/user/service/impl/RecognizeServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/target/classes/com/xs/nzwbh/user/service/impl/SearchServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web-service/web-user/target/classes/com/xs/nzwbh/user/service/impl/UserServiceImpl.class" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="3BbZuGZRj22cmxVCXJDUWk77ymz" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "Spring Boot.ServiceAillmApplication.executor": "Debug",
+    "Spring Boot.WebUserApplication.executor": "Debug",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/java/新建文件夹/git",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "run.configurations.included.in.services": "true",
+    "settings.editor.selected.configurable": "vcs.Git",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="ReactorSettings">
+    <option name="notificationShown" value="true" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\java\nzwbh-parent1\nzwbh-parent\service\service-aillm\src\main\resources" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="MicronautRunConfigurationType" />
+        <option value="QuarkusRunConfigurationType" />
+        <option value="SpringBootApplicationConfigurationType" />
+      </set>
+    </option>
+  </component>
+  <component name="RunManager" selected="Spring Boot.WebUserApplication">
+    <configuration name="ServerGatewayApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="server-gateway" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.xs.nzwbh.ServerGatewayApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ServiceAdminApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="service-admin" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.xs.nzwbh.ServiceAdminApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ServiceAiApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="service-ai" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.xs.nzwbh.ServiceAiApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ServiceAillmApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="service-aillm" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.xs.nzwbh.ServiceAillmApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.xs.nzwbh.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ServiceAnnouncementApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="service-announcement" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.xs.nzwbh.ServiceAnnouncementApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ServiceCropPestApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="service-pest" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.xs.nzwbh.pest.ServiceCropPestApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ServiceUserApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="service-user" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.xs.nzwbh.ServiceUserApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="WebUserApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="web-user" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.xs.nzwbh.WebUserApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.ServiceAillmApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9f38398b9061-39b83d9b5494-intellij.indexing.shared.core-IU-241.19416.15" />
+        <option value="bundled-js-predefined-1d06a55b98c1-0b3e54e931b4-JavaScript-IU-241.19416.15" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9ff7d567-7878-4cd5-b97f-4ddc9119a91a" name="Changes" comment="" />
+      <created>1703139903320</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1703139903320</updated>
+      <workItem from="1703139904406" duration="1538000" />
+      <workItem from="1774759951941" duration="9579000" />
+      <workItem from="1774787804986" duration="2455000" />
+      <workItem from="1774799752558" duration="2924000" />
+      <workItem from="1774831684881" duration="17755000" />
+      <workItem from="1774917465010" duration="164000" />
+      <workItem from="1774917638937" duration="47000" />
+      <workItem from="1774917716924" duration="8578000" />
+      <workItem from="1775321294432" duration="232000" />
+      <workItem from="1778154368487" duration="1741000" />
+      <workItem from="1779109645060" duration="1017000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>

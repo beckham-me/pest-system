@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="service-map-client" />
+        <module name="server-gateway" />
+        <module name="service-pestDetection" />
+        <module name="service-search-client" />
+        <module name="service-announcement" />
+        <module name="service-aillm-client" />
+        <module name="service-crop" />
+        <module name="web-mgr" />
+        <module name="service-user-client" />
+        <module name="service-utils" />
+        <module name="web-user" />
+        <module name="common-utils" />
+        <module name="service-pest-client" />
+        <module name="service-ai-client" />
+        <module name="service-admin-client" />
+        <module name="service-ai" />
+        <module name="service-user" />
+        <module name="service-admin" />
+        <module name="service-crop-client" />
+        <module name="service-search" />
+        <module name="model" />
+        <module name="service-announcement-client" />
+        <module name="service-aillm" />
+        <module name="service-pest" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="common" options="-parameters" />
+      <module name="common-utils" options="-parameters" />
+      <module name="model" options="-parameters" />
+      <module name="nzwbh-parent" options="-parameters" />
+      <module name="server-gateway" options="-parameters" />
+      <module name="service" options="-parameters" />
+      <module name="service-admin" options="-parameters" />
+      <module name="service-admin-client" options="-parameters" />
+      <module name="service-ai" options="-parameters" />
+      <module name="service-ai-client" options="-parameters" />
+      <module name="service-aillm" options="-parameters" />
+      <module name="service-aillm-client" options="-parameters" />
+      <module name="service-announcement" options="-parameters" />
+      <module name="service-announcement-client" options="-parameters" />
+      <module name="service-client" options="-parameters" />
+      <module name="service-crop" options="-parameters" />
+      <module name="service-crop-client" options="-parameters" />
+      <module name="service-map-client" options="-parameters" />
+      <module name="service-pest" options="-parameters" />
+      <module name="service-pest-client" options="-parameters" />
+      <module name="service-pestDetection" options="-parameters" />
+      <module name="service-search" options="-parameters" />
+      <module name="service-search-client" options="-parameters" />
+      <module name="service-user" options="-parameters" />
+      <module name="service-user-client" options="-parameters" />
+      <module name="service-utils" options="-parameters" />
+      <module name="web-mgr" options="-parameters" />
+      <module name="web-service" options="-parameters" />
+      <module name="web-user" options="-parameters" />
+    </option>
+  </component>
+</project>

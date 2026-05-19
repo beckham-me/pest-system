@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/common/common-utils/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/common/service-utils/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/common/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/model/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/server-gateway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-client/service-admin-client/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-client/service-ai-client/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-client/service-aillm-client/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-client/service-announcement-client/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-client/service-crop-client/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-client/service-map-client/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-client/service-pest-client/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-client/service-search-client/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-client/service-user-client/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-client/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-client/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service/service-admin/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service/service-ai/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service/service-aillm/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service/service-announcement/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service/service-crop/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service/service-pest/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service/service-pestDetection/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service/service-search/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service/service-user/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/web-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/web-service/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/web-service/web-mgr/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/web-service/web-user/src/main/java" charset="UTF-8" />
+  </component>
+</project>
